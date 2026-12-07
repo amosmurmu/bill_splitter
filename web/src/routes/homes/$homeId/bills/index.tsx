@@ -115,7 +115,7 @@ function BillsPage() {
         {bills?.map((bill) => (
           <Link
             key={bill.id}
-            to="/homes/$homeId/bills/$billId"
+            to="/homes/$homeId/bills/$homeId/bills/$billId"
             params={{ homeId, billId: bill.id }}
             className="flex items-center justify-between rounded-xl border border-border bg-card p-4 text-card-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
           >
