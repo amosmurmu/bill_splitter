@@ -6,7 +6,7 @@ import { billKeys, useBill } from '@/features/bills/queries'
 import { payShare } from '@/features/payments/api'
 import { formatMoney } from '@/utils/fmtMoney'
 
-export const Route = createFileRoute('/homes/$homeId/bills/$billId')({
+export const Route = createFileRoute('/homes/$homeId/bills/$homeId/bills/$billId')({
   component: BillDetailsPage,
 })
 
